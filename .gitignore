@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.rea-browser-profile/
+extracted/
+tools/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.claude/
+design-previews/
+
+# Local helper scripts, not part of the site
+rea.ps1
+start-rea-browser.ps1
+
+# Personal photos the site no longer shows
+public/shourya.jpg
+public/projects/systems-profile/01-shourya-tiwari.jpg
